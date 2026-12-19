@@ -1,0 +1,1 @@
+At MIRRORMANSHIP, standard-size LED mirrors are delivered in 7–10 days, and custom sizes or shapes ship 15–20 days after the design is approved. Each mirror travels in a wooden crate, because glass mirrors break easily in transit. Delivery is free across India, and every mirror has a 5-year home warranty. Size-wise prices with GST: mirrormanship.com/led-mirror-price
